@@ -1,0 +1,98 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+   
+  body {
+    background: linear-gradient(135deg, #0f0c29 0%, #1a1a2e 50%, #16213e 100%);
+    min-height: 100vh;
+    color: #ffffff;
+    font-family: "DM Sans", "Segoe UI", sans-serif;
+  }
+   
+  /* ── App wrapper ──────────────────────────────────────── */
+  .app {
+    max-width: 540px;
+    margin: 0 auto;
+    padding-bottom: 60px;
+  }
+   
+  /* ── Header ───────────────────────────────────────────── */
+  .header {
+    background: linear-gradient(180deg, #1e1b4b 0%, transparent 100%);
+    padding: 32px 24px 24px;
+    text-align: center;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    backdrop-filter: blur(12px);
+  }
+   
+  .header-title {
+    font-size: 28px;
+    font-weight: 700;
+    letter-spacing: -0.5px;
+  }
+   
+  .header-date {
+    color: rgba(255, 255, 255, 0.5);
+    font-size: 13px;
+    margin-top: 6px;
+  }
+   
+  /* ── Stats row ────────────────────────────────────────── */
+  .header-stats {
+    display: flex;
+    justify-content: center;
+    gap: 36px;
+    margin-top: 20px;
+  }
+   
+  .stat {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+  }
+   
+  .stat-value {
+    font-size: 32px;
+    font-weight: 700;
+  }
+   
+  .stat-label {
+    font-size: 11px;
+    color: rgba(255, 255, 255, 0.4);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+  }
+   
+  /* ── Progress bar ─────────────────────────────────────── */
+  .progress-bar-track {
+    height: 6px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 99px;
+    overflow: hidden;
+    max-width: 320px;
+    margin: 16px auto 0;
+  }
+   
+  .progress-bar-fill {
+    height: 100%;
+    background: linear-gradient(90deg, #ffd93d, #6bcb77);
+    border-radius: 99px;
+    transition: width 0.5s cubic-bezier(0.34, 1.56, 0.64, 1);
+  }
+   
+  /* ── Main content ─────────────────────────────────────── */
+  .main-content {
+    padding: 24px 16px;
+  }
+   
+  .placeholder {
+    text-align: center;
+    color: rgba(255, 255, 255, 0.3);
+    font-size: 15px;
+    margin-top: 60px
+}
